@@ -1,0 +1,12 @@
+{
+    "Python Version": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+    "Operating System": "Windows",
+    "CPU Count": 8,
+    "Library Versions": {
+        "NumPy": "2.6.0",
+        "Pandas": "3.1.2",
+        "Matplotlib": "3.11.2",
+        "Seaborn": "0.13.2",
+        "Scikit-learn": "1.10.0"
+    }
+}
